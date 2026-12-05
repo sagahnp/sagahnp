@@ -2,16 +2,16 @@
 
 **Full-stack engineer who designs and ships cloud infrastructure end to end.**
 
-7 years · Node.js, TypeScript, Python, React · serverless on AWS and GCP · infrastructure as code · now owning DevOps.
+7 years · Node.js, TypeScript, Python, React · serverless on GCP and AWS · infrastructure as code · now owning DevOps.
 
 ---
 
 ### Stack
 
-- **Backend:** Node.js · TypeScript · Python · FastAPI · Encore
+- **Backend:** Node.js · TypeScript · Python · FastAPI · Encore · PostgreSQL
 - **Frontend:** React · Next.js · Angular
-- **Cloud:** AWS Lambda · GCP Cloud Functions · CloudFormation
-- **DevOps:** Docker · GitHub Actions
+- **Cloud:** GCP (Cloud Run, Cloud Scheduler, Cloud Functions, IAM) · AWS (Lambda, CloudFormation)
+- **DevOps:** Docker · GitHub Actions · Elastic Stack
 
 ---
 

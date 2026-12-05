@@ -1,114 +1,32 @@
-# Hi there 👋 I'm Hari Naga Praveen Saga
+### Hari Naga Praveen Saga
 
-I'm a **Full Stack Software Engineer** passionate about building scalable web applications, developer tools, and AI-powered solutions.
+**Associate Architect · Full-stack engineer — TypeScript, Python, Google Cloud**
+Vijayawada, India · IST (UTC+5:30) · comfortable working with distributed teams
 
-I enjoy solving unfamiliar engineering challenges, learning new technologies quickly, and turning complex ideas into practical, maintainable software. Over the years, I've worked across frontend, backend, cloud infrastructure, AI integrations, and system architecture, adapting to whatever a project needed most.
-
-Outside of my day-to-day work, I build open-source projects to deepen my understanding of software architecture, developer experience, and modern engineering practices.
-
----
-
-## 🚀 Featured Projects
-
-### MakeForm
-
-A schema-driven TypeScript forms library for React focused on developer experience, strong typing, and reusable APIs.
-
-**Highlights**
-
-* Schema-driven form generation
-* Type-safe API design
-* Validation support
-* Published on npm
+I design and ship web platforms end to end: React/Next.js frontends, Node.js and FastAPI services, and their cloud setup on GCP. Outside work I build open-source developer tools, published on npm with CI, tests and docs.
 
 ---
 
-### VulneraScan *(In Development)*
+### Featured projects
 
-A cross-platform vulnerability scanning CLI that helps developers detect dependency vulnerabilities during development.
-
-Current focus:
-
-* Cross-platform CLI
-* Canonical vulnerability model
-* Developer-friendly reporting
-* Multi-language architecture
+| Project | What it is | Highlights |
+|---|---|---|
+| [**VulneraScan**](https://github.com/sagahnp/vulnerascan) | Local-first dependency vulnerability scanner (CLI + web dashboard), powered by the OSV database | 8 ecosystems (Node.js, Python, Go, Rust, Maven, Gradle, .NET, PHP) · SARIF, CycloneDX & SPDX exports · scan history dashboard · CI on Node 20/22 · [`npm i -g @hnpsaga/vulnerascan`](https://www.npmjs.com/package/@hnpsaga/vulnerascan) |
+| [**MakeForm**](https://github.com/sagahnp/makeform) | Schema-driven forms for React with full TypeScript type inference | Framework-agnostic core + React hooks · built-in validation · custom renderers · 20+ test suites · [live demo](https://makeform-demo.vercel.app) · [`@hnpsaga/makeform`](https://www.npmjs.com/package/@hnpsaga/makeform) |
 
 ---
 
-## 💭 Engineering Philosophy
+### Tech I use most
 
-I believe software should solve today's problems as simply as possible while leaving a clear path for tomorrow's growth.
+**Languages:** TypeScript · Python · SQL
+**Frontend:** React · Next.js · Angular
+**Backend:** Node.js · FastAPI · Spring Boot
+**Cloud & DevOps:** Google Cloud (GCP) · AWS · Docker · GitHub Actions · Jenkins
 
-I prefer pragmatic engineering over unnecessary abstraction, introducing complexity only when it delivers long-term value. My goal is to build software that is maintainable, adaptable, and enjoyable for other developers to work with.
-
----
-
-## 🛠 Technologies I Enjoy Working With
-
-### Languages
-
-* TypeScript
-* Python
-* SQL
-* Groovy
-
-### Frontend
-
-* React
-* Next.js
-* Angular
-
-### Backend
-
-* Node.js
-* FastAPI
-* Spring Boot
-
-### Cloud & Infrastructure
-
-* Google Cloud Platform (GCP)
-* AWS
-* Docker
-* GitHub Actions
-* Jenkins
+**Currently learning:** distributed systems · platform engineering · observability (OpenTelemetry)
 
 ---
 
-## 🌱 Currently Exploring
+### Contact
 
-* AI Platform Engineering
-* Model Context Protocol (MCP)
-* Distributed Systems
-* Developer Tooling
-* Security Tooling
-
----
-
-## 🎯 What I Enjoy Building
-
-I enjoy working on projects that involve:
-
-* Solving unfamiliar engineering challenges
-* Building developer-focused tools
-* Designing maintainable software architectures
-* Integrating modern AI capabilities into practical applications
-* Creating scalable cloud-native solutions
-* Improving developer experience through reusable libraries and automation
-
----
-
-## 📚 Outside of Work
-
-When I'm away from the keyboard, you'll usually find me watching movies or TV series. I enjoy exploring new ideas, experimenting with emerging technologies, and continuously learning through hands-on projects.
-
----
-
-## 📫 Connect
-
-* GitHub: **github.com/hnpsaga**
-* Email: **[hnpsaga@outlook.com](mailto:hnpsaga@outlook.com)**
-
----
-
-> *"I enjoy tackling unfamiliar engineering challenges and building pragmatic solutions that stand the test of time."*
+📧 [hnpsaga@outlook.com](mailto:hnpsaga@outlook.com)

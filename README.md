@@ -17,4 +17,4 @@
 
 ### Contact
 
-💼 [LinkedIn](https://www.linkedin.com/in/hnpsaga) · 📧 [hnpsaga@outlook.com](mailto:hnpsaga@outlook.com)
+💼 [LinkedIn](https://www.linkedin.com/in/sagahnp) · 📧 [hnpsaga@outlook.com](mailto:hnpsaga@outlook.com)
